@@ -104,14 +104,14 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.5rem; }
 .stats strong { display: block; font-family: var(--serif); font-size: 2.2rem; font-weight: 400; color: var(--accent); }
 .stats span { font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
 
-/* ---------- Services ---------- */
-.services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
-.services article { background: var(--bg); padding: 40px 32px; }
-.services h3 { font-size: 1.8rem; margin-bottom: .75rem; }
-.services p { color: var(--muted); }
-.services .price { margin-top: 1.5rem; color: var(--accent); font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; }
-.services .shop-link { display: inline-block; margin-top: 1rem; font-size: .85rem; color: var(--text); border-bottom: 1px solid var(--accent); padding-bottom: 2px; transition: color .2s; }
-.services .shop-link:hover { color: var(--accent); }
+/* ---------- Prints ---------- */
+.prints { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.prints-photo { width: 100%; aspect-ratio: 3/2; object-fit: cover; }
+.prints-text p { color: var(--muted); margin-bottom: 1rem; max-width: 55ch; }
+.prints-text h2 { margin-bottom: 1.25rem; }
+.prints-text a:not(.btn) { color: var(--text); border-bottom: 1px solid var(--accent); }
+.prints-text a:not(.btn):hover { color: var(--accent); }
+.prints-text .btn { margin-top: 1rem; }
 
 /* ---------- Contact ---------- */
 .contact { text-align: center; background: var(--bg-alt); }
@@ -159,7 +159,7 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.5rem; }
   }
   .nav.open { opacity: 1; pointer-events: auto; }
   .nav a { font-size: 1rem; color: var(--text); }
-  .about { grid-template-columns: 1fr; }
+  .about, .prints { grid-template-columns: 1fr; }
   .contact-form { grid-template-columns: 1fr; }
   .stats { gap: 1.5rem; }
   .lightbox { padding: 56px 16px; }
