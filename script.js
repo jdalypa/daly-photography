@@ -132,9 +132,13 @@
     const status = $(".form-status", form);
     // Without a real form endpoint, just show a message.
     if (form.getAttribute("action") === "#") {
+      // No form service yet: open the visitor's email app with the message filled in.
       e.preventDefault();
-      status.textContent = "Thanks! (Connect a form service to actually receive messages.)";
-      form.reset();
+      const d = new FormData(form);
+      const subject = "Website message from " + d.get("name");
+      const body = d.get("message") + "\n\n" + d.get("name") + "\n" + d.get("email");
+      window.location.href = "mailto:info@dalyphotography.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      status.textContent = "Your email app should open with your message. If it doesn't, email info@dalyphotography.com.";
       return;
     }
     e.preventDefault();

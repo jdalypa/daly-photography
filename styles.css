@@ -172,3 +172,5 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.5rem; }
 }
 .about-text a { color: var(--text); border-bottom: 1px solid var(--accent); }
 .about-text a:hover { color: var(--accent); }
+.contact > p a { color: var(--text); border-bottom: 1px solid var(--accent); }
+.contact > p a:hover { color: var(--accent); }
