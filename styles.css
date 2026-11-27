@@ -170,3 +170,5 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.5rem; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   html { scroll-behavior: auto; }
 }
+.about-text a { color: var(--text); border-bottom: 1px solid var(--accent); }
+.about-text a:hover { color: var(--accent); }
