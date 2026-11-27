@@ -110,6 +110,8 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.5rem; }
 .services h3 { font-size: 1.8rem; margin-bottom: .75rem; }
 .services p { color: var(--muted); }
 .services .price { margin-top: 1.5rem; color: var(--accent); font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; }
+.services .shop-link { display: inline-block; margin-top: 1rem; font-size: .85rem; color: var(--text); border-bottom: 1px solid var(--accent); padding-bottom: 2px; transition: color .2s; }
+.services .shop-link:hover { color: var(--accent); }
 
 /* ---------- Contact ---------- */
 .contact { text-align: center; background: var(--bg-alt); }
