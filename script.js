@@ -97,6 +97,15 @@
       d.textContent = PHOTOS[i].description;
       lbCap.appendChild(d);
     }
+    if (PHOTOS[i].shop) {
+      const a = document.createElement("a");
+      a.className = "btn lb-shop";
+      a.href = PHOTOS[i].shop;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = "Buy prints";
+      lbCap.appendChild(a);
+    }
   }
   function step(dir) {
     const list = visibleIndexes();

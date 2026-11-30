@@ -140,7 +140,7 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.5rem; }
 }
 .lightbox[hidden] { display: none; }
 .lightbox figure { max-width: 100%; max-height: 100%; display: flex; flex-direction: column; align-items: center; }
-.lightbox img { max-width: 100%; max-height: calc(100vh - 240px); object-fit: contain; }
+.lightbox img { max-width: 100%; max-height: calc(100vh - 300px); object-fit: contain; }
 .lightbox figcaption { margin-top: 16px; max-width: 62ch; text-align: center; }
 .lightbox .lb-title { display: block; font-family: var(--serif); font-size: 1.4rem; color: var(--text); }
 .lightbox .lb-desc { display: block; margin-top: 8px; font-size: .9rem; line-height: 1.6; color: var(--muted); }
@@ -176,3 +176,4 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.5rem; }
 .about-text a:hover { color: var(--accent); }
 .contact > p a { color: var(--text); border-bottom: 1px solid var(--accent); }
 .contact > p a:hover { color: var(--accent); }
+.lightbox .lb-shop { display: inline-block; margin-top: 16px; }
