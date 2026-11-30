@@ -46,7 +46,7 @@ const PHOTOS = [
     shop: "https://fineartamerica.com/featured/buffalo-trace-barrel-john-daly.html",
     description: "A retired bourbon barrel rests in a bed of marigolds and tall grasses, its stenciled name still proud on the oak. It's a warm nod to Kentucky hospitality, the kind of welcome that says sit down and stay a while." },
   { src: "images/maine-lighthouse.jpg", title: "Portland Head Light", category: "Coastal",
-    shop: "https://fineartamerica.com/featured/portland-maine-lighthouse-flowers-john-daly.html",
+    shop: "https://fineartamerica.com/featured/1-maine-lighthouse-john-daly.html",
     description: "A white lighthouse stands steady above the rugged Maine coast as soft clouds sweep across a wide blue sky. The red-roofed keeper's house and the calm sea beyond make it feel safe, timeless and welcoming, like coming home." },
   { src: "images/arches-national-park-utah.jpg", title: "Desert Light, Arches National Park", category: "Landscapes",
     shop: "https://fineartamerica.com/featured/1-arches-national-park-utah-john-daly.html",
