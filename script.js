@@ -86,7 +86,17 @@
     index = i;
     lbImg.src = PHOTOS[i].src;
     lbImg.alt = PHOTOS[i].title;
-    lbCap.textContent = PHOTOS[i].title;
+    lbCap.innerHTML = "";
+    const t = document.createElement("span");
+    t.className = "lb-title";
+    t.textContent = PHOTOS[i].title;
+    lbCap.appendChild(t);
+    if (PHOTOS[i].description) {
+      const d = document.createElement("span");
+      d.className = "lb-desc";
+      d.textContent = PHOTOS[i].description;
+      lbCap.appendChild(d);
+    }
   }
   function step(dir) {
     const list = visibleIndexes();
