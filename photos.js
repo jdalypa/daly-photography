@@ -10,7 +10,7 @@
 // ============================================================
 const PHOTOS = [
   { src: "images/glade-creek-grist-mill-2.jpg", title: "Glade Creek Mill in Autumn", category: "Waterfalls & Mills",
-    shop: "https://fineartamerica.com/featured/2-glade-creek-grist-mill-john-daly.html",
+    shop: "https://fineartamerica.com/featured/1-glade-creek-grist-mill-john-daly.html",
     description: "Tucked into the forest, the mill peeks out from behind a small, silky waterfall. Soft early light and the first golden leaves make this a quiet morning moment you can step into again and again." },
   { src: "images/delicate-arch.jpg", title: "Delicate Arch", category: "Landscapes", hero: true,
     shop: "https://fineartamerica.com/featured/delicate-arch-john-daly.html",
@@ -24,6 +24,9 @@ const PHOTOS = [
   { src: "images/whiskey-barrels-on-rail.jpg", title: "Barrels on the Rail", category: "Bourbon",
     shop: "https://fineartamerica.com/featured/whiskey-barrels-on-rail-john-daly.html",
     description: "Old rails curve through green grass toward a row of barrels waiting beside a brick rickhouse. Behind those iron shutters, bourbon ages slowly in the dark, a reminder that the best things simply can't be rushed." },
+  { src: "images/glade-creek-grist-mill-bridge.jpg", title: "Glade Creek Grist Mill from the Footbridge", category: "Waterfalls & Mills",
+    shop: "https://fineartamerica.com/featured/2-glade-creek-grist-mill-john-daly.html",
+    description: "Glade Creek Grist Mill, a fully functional replica of Cooper's Mill. Babcock State Park in West Virginia." },
   { src: "images/glade-creek-grist-mill.jpg", title: "Glade Creek Grist Mill", category: "Waterfalls & Mills", hero: true,
     shop: "https://fineartamerica.com/featured/glade-creek-grist-mill-john-daly.html",
     description: "The old mill rests beside its red waterwheel as Glade Creek tumbles over smooth stones below. Early autumn is just touching the hillside, and the whole scene feels like a place time has politely agreed to leave alone." },
@@ -88,7 +91,7 @@ const PHOTOS = [
     shop: "https://fineartamerica.com/featured/barn-john-daly.html",
     description: "The last light of the day pours through the barn and settles on an old tractor that has finished its work. Weathered boards, fieldstone and a quiet sky make it feel like the end of a long, honest day on the farm." },
   { src: "images/glade-creek-grist-mill-3.jpg", title: "Hidden Mill, Glade Creek", category: "Waterfalls & Mills",
-    shop: "https://fineartamerica.com/profiles/3-john-daly.html",
+    shop: "https://fineartamerica.com/featured/4-glade-creek-grist-mill-john-daly.html",
     description: "The weathered mill sits half hidden among the trees, while water slips gently over a wide stone ledge in front. Rich greens, warm golds and the hush of moving water make it a peaceful retreat for any room." },
   { src: "images/ocean-sunrise.jpg", title: "First Light on the Horizon", category: "Coastal",
     shop: "https://fineartamerica.com/featured/ocean-sunrise-john-daly.html",
