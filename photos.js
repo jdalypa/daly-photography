@@ -26,7 +26,7 @@ const PHOTOS = [
     description: "Old rails curve through green grass toward a row of barrels waiting beside a brick rickhouse. Behind those iron shutters, bourbon ages slowly in the dark, a reminder that the best things simply can't be rushed." },
   { src: "images/glade-creek-grist-mill-bridge.jpg", title: "Glade Creek Grist Mill from the Footbridge", category: "Waterfalls & Mills",
     shop: "https://fineartamerica.com/featured/2-glade-creek-grist-mill-john-daly.html",
-    description: "Glade Creek Grist Mill, a fully functional replica of Cooper's Mill. Babcock State Park in West Virginia." },
+    description: "A weathered wooden footbridge leads the eye across Glade Creek to the old mill and its rust-red waterwheel. Early autumn is just beginning to warm the hillside behind it, while the creek slips quietly over the stones below." },
   { src: "images/glade-creek-grist-mill.jpg", title: "Glade Creek Grist Mill", category: "Waterfalls & Mills", hero: true,
     shop: "https://fineartamerica.com/featured/glade-creek-grist-mill-john-daly.html",
     description: "The old mill rests beside its red waterwheel as Glade Creek tumbles over smooth stones below. Early autumn is just touching the hillside, and the whole scene feels like a place time has politely agreed to leave alone." },
