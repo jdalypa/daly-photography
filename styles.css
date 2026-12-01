@@ -100,7 +100,7 @@ h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.5rem; }
 
 /* ---------- About ---------- */
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 96px); align-items: center; background: var(--bg-alt); }
-.about-photo { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+.about-photo { width: 100%; aspect-ratio: 3/4; object-fit: cover; }
 .about-text p { color: var(--muted); margin-bottom: 1rem; max-width: 60ch; }
 .about-text .lead { font-family: var(--serif); font-size: 1.5rem; line-height: 1.4; color: var(--text); }
 .stats { list-style: none; display: flex; gap: 2.5rem; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--line); }
