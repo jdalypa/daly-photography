@@ -72,7 +72,7 @@ const PHOTOS = [
   { src: "images/whiskey-barrels.jpg", title: "Resting Barrels", category: "Bourbon",
     shop: "https://fineartamerica.com/featured/whiskey-barrels-john-daly.html",
     description: "Row after row of oak barrels lie quietly against an old stone wall, each one holding years of patience. The soft light and weathered wood capture the calm, unhurried rhythm of a distillery at rest." },
-  { src: "images/corolla.jpg", title: "Pelican at Sunrise, Corolla", category: "Coastal",
+  { src: "images/corolla.jpg", title: "Sunrise in Corolla, NC", category: "Coastal",
     shop: "https://fineartamerica.com/featured/corolla-john-daly.html",
     description: "The sun rises in a blaze of orange as a lone pelican glides low over the waves. It's the beginning of a new day on the Outer Banks, full of warmth, freedom and quiet promise." },
   { src: "images/rockville-bridge.jpg", title: "Rockville Bridge", category: "Landscapes",
